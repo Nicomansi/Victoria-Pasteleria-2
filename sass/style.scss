@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Mono&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+$titulo: Dancing Script;
+$colorfuenteprincipal: rgb(246, 147, 147);
+$subtitulo: libertinus mono; 
+$body: dm sans;
+$colorbody: radial-gradient(circle,rgba(199, 143, 147, 1) 0%, rgba(252, 70, 107, 1) 100%);
+$heighheaderfooter: 200px;
+$colorheader: rgb(187, 36, 91);
+$colortexto: black;
+$altologo: 150px;
+$tamañorrhh: 80px;
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header, footer{
+    height: $heighheaderfooter;
+    background-color: $colorheader;
+}
+main{
+    background-color: $colorbody;
+}
+
+//Anidamientos
+.encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    a{
+        .logo{
+                height: $altologo;
+        }
+    }
+    h1{
+        font-family: $titulo;
+        color: $colorfuenteprincipal;
+        font-size: 500%;
+        text-align: center;
+    }
+    h2{
+        font-family: $subtitulo;
+        color: $colorfuenteprincipal;
+        text-align: center;
+    }
+    ul{
+        display: flex;
+        list-style: none;
+        li{
+                margin: 0 10px;
+                border: 1px solid  $colorfuenteprincipal;
+                background: $colorfuenteprincipal;
+                border-radius: 5px;
+                padding: 3px;
+            .nav{
+                text-decoration: none;
+                color: $colorheader;
+            }
+        }
+    }
+}
+
+main{
+    p{
+    font-size: 30p;
+    margin: 20px;
+    color: $colortexto;
+    }
+    .carru{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .d-block{
+            height: 100vh;
+            width: auto;
+        }
+    }
+}
+
+.pie{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    h2{
+        font-family: $body;
+        color: $colortexto;
+        font-size: 15px;
+    }
+    nav{
+        display: flex;
+        gap: 10px;
+        list-style: none;
+        .rrhh{
+            height: $tamañorrhh;
+        }
+        .whatsapp{
+            height: $tamañorrhh;
+            position:fixed;
+            bottom: 50px;
+            right: 50px;
+        }
+    }
+
+}
+
